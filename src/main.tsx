@@ -1,6 +1,6 @@
 import { StrictMode, Suspense, lazy } from 'react'
 import { createRoot } from 'react-dom/client'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Navigate, Routes, Route } from 'react-router-dom'
 import { inject } from '@vercel/analytics'
 import './index.css'
 import Layout from './Layout'
@@ -27,7 +27,6 @@ const pages = {
   collage: lazy(() => import('./pages/Collage')),
   'image-to-pdf': lazy(() => import('./pages/ImageToPdf')),
   'merge-pdf': lazy(() => import('./pages/MergePdf')),
-  'split-pdf': lazy(() => import('./pages/SplitPdf')),
   'organize-pdf': lazy(() => import('./pages/OrganizePdf')),
   'sign-pdf': lazy(() => import('./pages/SignPdf')),
   'tambah-teks-pdf': lazy(() => import('./pages/TambahTeksPdf')),
@@ -79,6 +78,7 @@ createRoot(document.getElementById('root')!).render(
               {Object.entries(pages).map(([path, Page]) => (
                 <Route key={path} path={path} element={<Page />} />
               ))}
+              <Route path="split-pdf" element={<Navigate to="/organize-pdf" replace />} />
               <Route path="*" element={<NotFound />} />
             </Route>
           </Routes>

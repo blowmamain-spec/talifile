@@ -34,8 +34,7 @@ export const tools: Tool[] = [
 
   // PDF
   { id: 'merge-pdf', path: '/merge-pdf', title: 'Merge PDF', description: 'Gabungkan beberapa PDF jadi satu, urutan bisa diatur.', category: 'pdf', keywords: 'gabung satukan pdf', accepts: PDF },
-  { id: 'split-pdf', path: '/split-pdf', title: 'Split PDF', description: 'Pisahkan halaman PDF atau ambil halaman tertentu.', category: 'pdf', keywords: 'pisah ambil halaman potong', accepts: PDF },
-  { id: 'organize-pdf', path: '/organize-pdf', title: 'Organize PDF', description: 'Hapus, putar, atau atur ulang urutan halaman.', category: 'pdf', keywords: 'urutkan putar hapus halaman rotate', accepts: PDF },
+  { id: 'organize-pdf', path: '/organize-pdf', title: 'Atur & Pisah PDF', description: 'Pilih halaman dengan ketik nomor, pisah, hapus, putar, atau urutkan ulang.', category: 'pdf', keywords: 'split pisah ambil ekstrak halaman potong urutkan putar hapus organize rotate nomor halaman zip', accepts: PDF },
   { id: 'sign-pdf', path: '/sign-pdf', title: 'Sign PDF', description: 'Tanda tangan dan tanggal di PDF, tanpa print.', category: 'pdf', keywords: 'ttd tanda tangan signature tanggal', accepts: PDF },
   { id: 'tambah-teks-pdf', path: '/tambah-teks-pdf', title: 'Tulis di PDF', description: 'Tambahkan teks bebas di mana saja pada halaman PDF.', category: 'pdf', keywords: 'edit teks isi formulir ketik tulis catatan', accepts: PDF },
   { id: 'fill-pdf-form', path: '/fill-pdf-form', title: 'Isi Form PDF', description: 'Isi field formulir PDF yang bisa diisi.', category: 'pdf', keywords: 'formulir field acroform isi', accepts: PDF },

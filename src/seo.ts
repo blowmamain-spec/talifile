@@ -86,17 +86,11 @@ export const toolSeo: Record<string, PageSeo> = {
     intro: 'Satukan beberapa PDF, misalnya berkas lamaran atau laporan, jadi satu file dengan urutan yang kamu tentukan.',
     steps: ['Pilih semua PDF yang mau digabung.', 'Geser untuk mengatur urutan.', 'Klik gabungkan dan download PDF-nya.'],
   },
-  'split-pdf': {
-    title: 'Pisah PDF Online: Ambil Halaman Tertentu (Split PDF)',
-    description: `Pisahkan halaman PDF atau ambil halaman tertentu saja jadi file baru. ${free}`,
-    intro: 'Ambil hanya halaman yang kamu perlukan dari PDF yang tebal.',
-    steps: ['Upload PDF.', 'Pilih halaman yang mau diambil atau dipisahkan.', 'Download hasilnya.'],
-  },
   'organize-pdf': {
-    title: 'Atur Halaman PDF Online: Hapus, Putar, Urutkan',
-    description: `Hapus halaman, putar halaman yang miring, dan susun ulang urutan halaman PDF. ${free}`,
-    intro: 'Rapikan PDF hasil scan: buang halaman kosong, putar yang terbalik, dan atur urutannya.',
-    steps: ['Upload PDF.', 'Hapus, putar, atau geser halaman.', 'Simpan dan download PDF yang sudah rapi.'],
+    title: 'Atur & Pisah PDF Online: Ambil Halaman Tertentu, Hapus, Putar, Urutkan',
+    description: `Pilih halaman PDF dengan ketik nomor (misalnya 40, 70 atau 1-5), pisahkan per halaman jadi ZIP, hapus, putar, atau susun ulang urutannya. ${free}`,
+    intro: 'Ambil halaman tertentu dari PDF tebal tanpa klik satu per satu, pisahkan tiap halaman jadi file sendiri, atau rapikan urutan dan rotasi halaman.',
+    steps: ['Upload file PDF.', 'Ketik nomor halaman (misalnya 40, 70 atau 1-5) atau klik langsung, lalu atur urutan dan putar jika perlu.', 'Simpan halaman terpilih jadi 1 PDF atau pisah jadi file terpisah dalam ZIP.'],
   },
   'sign-pdf': {
     title: 'Tanda Tangan PDF Online Gratis, Tanpa Print',
