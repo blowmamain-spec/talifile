@@ -176,6 +176,12 @@ export const toolSeo: Record<string, PageSeo> = {
     intro: 'Buat QR untuk link pendaftaran, menu, atau password WiFi. Atau baca isi QR dari screenshot.',
     steps: ['Pilih isi QR: link, teks, atau WiFi.', 'Atur warna dan tambahkan logo kalau perlu.', 'Download sebagai PNG atau SVG.'],
   },
+  shortlink: {
+    title: 'Shortlink Online Gratis: Perpendek & Edit Link Custom seperti Bitly',
+    description: 'Perpendek URL dengan custom slug, buat QR code otomatis, dan edit tujuan link kapan saja pakai kode edit tanpa perlu membuat akun.',
+    intro: 'Buat link pendek dengan nama pilihan sendiri, pantau jumlah klik, dan ubah tujuan link kapan saja tanpa login cukup dengan kode edit rahasia.',
+    steps: ['Tempel URL tujuan dan isi custom slug kalau mau.', 'Klik buat shortlink, lalu salin link pendek dan simpan kode editnya.', 'Ubah tujuan link atau slug kapan saja langsung dari browser ini atau dari perangkat lain dengan kode edit.'],
+  },
 }
 
 export const pageSeo: Record<string, { title: string; description: string }> = {

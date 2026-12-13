@@ -7,7 +7,10 @@
     { "source": "/pdf-ke-teks", "destination": "/konversi", "permanent": true },
     { "source": "/split-pdf", "destination": "/organize-pdf", "permanent": true }
   ],
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
+  "rewrites": [
+    { "source": "/s/:slug", "destination": "/api/go?slug=:slug" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ],
   "headers": [
     {
       "source": "/(.*)",

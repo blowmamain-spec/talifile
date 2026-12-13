@@ -8,7 +8,7 @@ import type { Tool } from '../tools'
 
 type Concept =
   | 'img' | 'pdf' | 'word' | 'text' | 'convert' | 'compress' | 'merge' | 'split' | 'organize' | 'rotate' | 'crop'
-  | 'resize' | 'stretch' | 'removebg' | 'sign' | 'date' | 'watermark' | 'pagenum' | 'lock' | 'ocr' | 'redact' | 'metadata' | 'qr'
+  | 'resize' | 'stretch' | 'removebg' | 'sign' | 'date' | 'watermark' | 'pagenum' | 'lock' | 'ocr' | 'redact' | 'metadata' | 'qr' | 'shortlink'
   | 'collage' | 'pasfoto' | 'twibbon' | 'form' | 'write' | 'info' | 'pagesize' | 'nup' | 'batch' | 'heic' | 'page' | 'jpg' | 'png'
   | 'webp' | 'read' | 'id' | 'print' | 'verb'
 
@@ -42,6 +42,7 @@ const vocab: Record<Concept, string[]> = {
   redact: ['sensor', 'blur', 'redact', 'redaksi', 'sembunyikan', 'hide', 'tutup', 'pixelate', 'samarkan', 'hitamkan', 'coret', 'privasi', 'privacy', 'wajah', 'muka', 'face', 'rahasia', 'confidential'],
   metadata: ['metadata', 'exif', 'gps', 'lokasi', 'location', 'info kamera'],
   qr: ['qr', 'qrcode', 'qr code', 'barcode', 'kode qr', 'wifi', 'scan qr'],
+  shortlink: ['shortlink', 'short link', 'shorten', 'shortenlink', 'shortener', 'bitly', 'bit ly', 'tinyurl', 'perpendek', 'pendekin', 'pendekkan', 'link', 'tautan', 'url', 'slug', 'redirect'],
   collage: ['kolase', 'collage', 'grid', 'gabung foto', 'susun foto'],
   pasfoto: ['pas foto', 'pasfoto', 'passport', 'paspor', 'foto formal', 'foto ktp', '3x4', '4x6', '2x3', 'cpns', 'ijazah', 'lamaran', 'background merah', 'background biru'],
   twibbon: ['twibbon', 'twibon', 'twibbonize', 'frame', 'bingkai', 'bingkai foto', 'frame foto', 'pasang twibbon', 'pasang frame', 'overlay', 'kampanye', 'panitia'],
@@ -88,6 +89,7 @@ const toolConcepts: Record<string, Partial<Record<Concept, number>>> = {
   'crop-pdf': { crop: 3, pdf: 2 },
   'info-pdf': { info: 3, pdf: 2, metadata: 1 },
   'qr-code': { qr: 3 },
+  shortlink: { shortlink: 3, qr: 1 },
 }
 
 // Words that carry no meaning on their own ("saya mau ...").

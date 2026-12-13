@@ -35,8 +35,17 @@ export default function Privasi() {
       <div className="mt-8 space-y-5 leading-relaxed">
         <h2 className="text-xl font-semibold tracking-tight">File kamu</h2>
         <p>
-          File yang kamu pilih di TaliFile tidak pernah dikirim ke server. Semua pengolahan terjadi di browser kamu. Begitu
-          tab ditutup, file yang tadi dibuka hilang dari memori browser.
+          File yang kamu pilih di TaliFile tidak pernah dikirim ke server. Semua pengolahan gambar, PDF, dan dokumen terjadi
+          di browser kamu. Begitu tab ditutup, file yang tadi dibuka hilang dari memori browser.
+        </p>
+
+        <h2 className="pt-2 text-xl font-semibold tracking-tight">Khusus fitur Shortlink</h2>
+        <p>
+          Berbeda dari tool pengolahan file, fitur <strong>Shortlink</strong> menyimpan URL tujuan, custom slug, jumlah klik,
+          serta hash dari kode edit di database Supabase agar link pendek (<code className="text-sm">/s/...</code>) bisa
+          dibuka dari perangkat mana saja dan diedit ulang oleh pembuatnya. Kode edit aslinya disimpan di penyimpanan lokal
+          browser kamu. Untuk mencegah penyalahgunaan spam, hash alamat IP (bukan IP asli) dipakai sementara untuk membatasi
+          jumlah pembuatan link per jam.
         </p>
 
         <h2 className="pt-2 text-xl font-semibold tracking-tight">Yang diunduh dari luar</h2>

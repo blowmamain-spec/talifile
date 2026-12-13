@@ -51,6 +51,7 @@ export const tools: Tool[] = [
 
   // Lainnya
   { id: 'qr-code', path: '/qr-code', title: 'QR Code', description: 'Buat QR untuk link, teks, atau WiFi. Bisa juga membaca QR.', category: 'lainnya', keywords: 'qr barcode wifi link scan baca', accepts: '' },
+  { id: 'shortlink', path: '/shortlink', title: 'Shortlink', description: 'Perpendek link dengan custom slug dan edit tujuan kapan saja tanpa akun.', category: 'lainnya', keywords: 'shortlink short link shorten shortener bitly perpendek pendekin tautan url slug redirect', accepts: '' },
 ]
 
 export const categoryLabels: Record<Category, string> = {

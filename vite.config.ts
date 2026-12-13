@@ -159,6 +159,7 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2}'],
         // The 3 MB HEIC decoder is only needed by iPhone users of Convert: cached on first use instead of for every visitor.
         globIgnores: ['**/heic-to-*.js', '**/og.png'],
+        navigateFallbackDenylist: [/^\/api\//, /^\/s\//],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
         runtimeCaching: [
           {

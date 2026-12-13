@@ -227,6 +227,13 @@ const paths: Record<string, React.ReactNode> = {
       <path strokeLinecap="round" d="M11.5 11.5h2v2M17 11.5v0M15.5 15.5H17V17M11.5 17h1.5" />
     </>
   ),
+  shortlink: (
+    <>
+      <path strokeLinecap="round" strokeLinejoin="round" d="M8.5 11.5 11.5 8.5" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="M10.8 6.4 12.2 5a3.2 3.2 0 1 1 4.5 4.5l-1.4 1.4" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="M9.2 13.6 7.8 15a3.2 3.2 0 1 1-4.5-4.5l1.4-1.4" />
+    </>
+  ),
   'split-pdf': (
     <>
       <rect x="2.5" y="3" width="6.5" height="14" rx="1.6" />
