@@ -40,16 +40,18 @@ export async function GET(request: Request): Promise<Response> {
     })
   }
 
-  const sbUrl = process.env.SUPABASE_URL?.replace(/\/+$/, '')
-  const sbKey = process.env.SUPABASE_SERVICE_ROLE_KEY
+  const sbUrl = process.env.SUPABASE_URL?.trim().replace(/\/+$/, '')
+  const sbKey = process.env.SUPABASE_SERVICE_ROLE_KEY?.trim()
   if (!sbUrl || !sbKey) {
     return new Response('Shortlink service is not configured.', { status: 503 })
   }
 
-  const headers = {
+  const headers: Record<string, string> = {
     apikey: sbKey,
-    Authorization: `Bearer ${sbKey}`,
     'Content-Type': 'application/json',
+  }
+  if (!sbKey.startsWith('sb_')) {
+    headers.Authorization = `Bearer ${sbKey}`
   }
 
   try {

@@ -53,19 +53,36 @@ function json(data: unknown, status = 200) {
 }
 
 function getEnv() {
-  const url = process.env.SUPABASE_URL?.replace(/\/+$/, '')
-  const key = process.env.SUPABASE_SERVICE_ROLE_KEY
+  const url = process.env.SUPABASE_URL?.trim().replace(/\/+$/, '')
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY?.trim()
   if (!url || !key) return null
   return { url, key }
 }
 
-function sbHeaders(key: string, extra?: Record<string, string>) {
-  return {
+function sbHeaders(key: string, extra?: Record<string, string>): Record<string, string> {
+  const headers: Record<string, string> = {
     apikey: key,
-    Authorization: `Bearer ${key}`,
     'Content-Type': 'application/json',
     ...extra,
   }
+  // Legacy JWT keys require Authorization: Bearer; new Supabase sb_secret_ keys fail if sent as Bearer JWT.
+  if (!key.startsWith('sb_')) {
+    headers.Authorization = `Bearer ${key}`
+  }
+  return headers
+}
+
+function diagnoseSupabaseError(status: number, bodyText: string): string {
+  if (status === 401 || /invalid.*jwt|invalid api key/i.test(bodyText)) {
+    return 'API key Supabase tidak valid. Pastikan pakai Secret key (sb_secret_...) atau legacy service_role key.'
+  }
+  if (status === 403 || /42501|row-level security/i.test(bodyText)) {
+    return 'Akses ditolak RLS Supabase. Pastikan memakai Secret / service_role key (bukan publishable / anon key).'
+  }
+  if (status === 404 || /PGRST205|42P01|Could not find the table/i.test(bodyText)) {
+    return 'Tabel short_links belum ditemukan di Supabase. Jalankan dulu sql/short_links.sql di SQL Editor.'
+  }
+  return `Gagal menyimpan shortlink ke database (Supabase HTTP ${status}).`
 }
 
 function sha256(value: string): string {
@@ -255,7 +272,7 @@ export async function POST(request: Request): Promise<Response> {
           continue
         }
         console.error('[shortlinks POST]', res.status, text)
-        return json({ error: 'Gagal menyimpan shortlink ke database.' }, 500)
+        return json({ error: diagnoseSupabaseError(res.status, text) }, 500)
       }
 
       const created = ((await res.json()) as ShortLinkRow[])[0]
