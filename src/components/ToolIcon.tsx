@@ -27,6 +27,15 @@ const paths: Record<string, React.ReactNode> = {
       <path strokeLinecap="round" strokeLinejoin="round" d="M14 18V7a1 1 0 0 0-1-1H2" />
     </>
   ),
+  'stretch-foto': (
+    <>
+      <rect x="4.5" y="4.5" width="11" height="11" rx="1.6" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="M1.8 10h2.7m-1.4-1.4L1.8 10l1.3 1.4" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="M18.2 10h-2.7m1.4-1.4L18.2 10l-1.3 1.4" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="M10 1.8v2.7M8.6 3.1 10 1.8l1.4 1.3" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="M10 18.2v-2.7m-1.4 1.4L10 18.2l1.4-1.3" />
+    </>
+  ),
   'image-to-pdf': (
     <>
       <rect x="2.5" y="4" width="8.5" height="8.5" rx="1.6" />

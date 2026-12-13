@@ -8,7 +8,7 @@ import type { Tool } from '../tools'
 
 type Concept =
   | 'img' | 'pdf' | 'word' | 'text' | 'convert' | 'compress' | 'merge' | 'split' | 'organize' | 'rotate' | 'crop'
-  | 'resize' | 'removebg' | 'sign' | 'date' | 'watermark' | 'pagenum' | 'lock' | 'ocr' | 'redact' | 'metadata' | 'qr'
+  | 'resize' | 'stretch' | 'removebg' | 'sign' | 'date' | 'watermark' | 'pagenum' | 'lock' | 'ocr' | 'redact' | 'metadata' | 'qr'
   | 'collage' | 'pasfoto' | 'twibbon' | 'form' | 'write' | 'info' | 'pagesize' | 'nup' | 'batch' | 'heic' | 'page' | 'jpg' | 'png'
   | 'webp' | 'read' | 'id' | 'print' | 'verb'
 
@@ -30,6 +30,7 @@ const vocab: Record<Concept, string[]> = {
   rotate: ['rotate', 'putar', 'memutar', 'balik', 'flip', 'mirror', 'cermin', 'miring', 'terbalik', 'orientasi'],
   crop: ['crop', 'potong', 'memotong', 'pangkas', 'trim', 'cut', 'margin', 'pinggir'],
   resize: ['resize', 'ubah ukuran', 'ukuran', 'dimensi', 'dimension', 'pixel', 'piksel', 'px', 'perbesar', 'lebar', 'tinggi', 'scale'],
+  stretch: ['stretch', 'gepeng', 'foto gepeng', 'perbaiki gepeng', 'melar', 'tarik', 'regang', 'regangkan', 'proporsi', 'rasio', 'aspect ratio', 'pipih', 'lonjong', '4 3', '16 9'],
   removebg: ['background', 'bg', 'latar', 'latar belakang', 'hapus background', 'hapus latar', 'remove background', 'removebg', 'transparan', 'transparent', 'nobg', 'no bg', 'cutout'],
   sign: ['sign', 'signature', 'ttd', 'tanda tangan', 'tandatangan', 'paraf', 'esign', 'e-sign', 'tanda'],
   date: ['tanggal', 'date', 'stempel tanggal'],
@@ -65,6 +66,7 @@ const toolConcepts: Record<string, Partial<Record<Concept, number>>> = {
   'pasang-twibbon': { twibbon: 3, img: 2, collage: 1 },
   compress: { compress: 3, img: 1, pdf: 1, jpg: 1, batch: 1 },
   'crop-resize': { crop: 3, resize: 3, img: 2 },
+  'stretch-foto': { stretch: 3, resize: 2, img: 2 },
   'resize-banyak': { resize: 3, batch: 3, img: 2 },
   'putar-gambar': { rotate: 3, img: 2 },
   'sensor-gambar': { redact: 3, img: 2, id: 2 },

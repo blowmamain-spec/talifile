@@ -18,6 +18,7 @@ const pages = {
   'pasang-twibbon': lazy(() => import('./pages/PasangTwibbon')),
   compress: lazy(() => import('./pages/Compress')),
   'crop-resize': lazy(() => import('./pages/CropResize')),
+  'stretch-foto': lazy(() => import('./pages/StretchFoto')),
   'resize-banyak': lazy(() => import('./pages/ResizeBanyak')),
   'putar-gambar': lazy(() => import('./pages/PutarGambar')),
   'convert-image': lazy(() => import('./pages/ConvertImage')),

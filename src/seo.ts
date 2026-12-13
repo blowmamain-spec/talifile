@@ -44,6 +44,12 @@ export const toolSeo: Record<string, PageSeo> = {
     intro: 'Potong bagian yang perlu dengan kotak yang bisa ditarik dari keempat sisi dan sudut, lalu tentukan lebar hasil tanpa membuat gambar gepeng.',
     steps: ['Upload gambar.', 'Tarik kotak potong atau pilih rasio, lalu atur ukuran hasil.', 'Proses dan download sebagai JPG, PNG, atau WebP.'],
   },
+  'stretch-foto': {
+    title: 'Stretch Foto Online: Perbaiki Foto Gepeng & Tarik ke Rasio 4:3, 16:9',
+    description: `Tarik foto ke atas, bawah, kiri, atau kanan secara bebas untuk memperbaiki foto gepeng atau ubah ke rasio 1:1, 4:3, 16:9 tanpa memotong. ${free}`,
+    intro: 'Untuk foto yang terlanjur gepeng atau perlu diregangkan ke rasio tertentu tanpa memotong bagian gambar. Tarik langsung dari keempat sisi atau pilih template rasio.',
+    steps: ['Upload gambar yang ingin diregangkan atau diperbaiki proporsinya.', 'Tarik pegangan atas, bawah, kiri, kanan, atau pilih template rasio seperti 4:3 dan 16:9.', 'Download hasilnya sebagai JPG, PNG, atau WebP.'],
+  },
   'resize-banyak': {
     title: 'Resize Banyak Gambar Sekaligus Online, Hasil ZIP',
     description: `Ubah ukuran puluhan foto sekaligus dengan aturan yang sama, berdasarkan sisi terpanjang atau persentase. ${free}`,
