@@ -66,7 +66,7 @@ const toolConcepts: Record<string, Partial<Record<Concept, number>>> = {
   'pasang-twibbon': { twibbon: 3, img: 2, collage: 1 },
   compress: { compress: 3, img: 1, pdf: 1, jpg: 1, batch: 1 },
   'crop-resize': { crop: 3, resize: 3, img: 2 },
-  'stretch-foto': { stretch: 3, resize: 2, img: 2 },
+  'stretch-foto': { stretch: 3, resize: 2, img: 2, batch: 2 },
   'resize-banyak': { resize: 3, batch: 3, img: 2 },
   'putar-gambar': { rotate: 3, img: 2 },
   'sensor-gambar': { redact: 3, img: 2, id: 2 },
